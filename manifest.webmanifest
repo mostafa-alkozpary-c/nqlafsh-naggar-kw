@@ -1,0 +1,18 @@
+{
+  "name": "شركة نور الحسين لنقل العفش والنجارة - الكويت",
+  "short_name": "نور الحسين",
+  "description": "شركة نور الحسين لنقل وتغليف العفش ونجار فك وتركيب الأثاث في جميع مناطق الكويت - 99082626",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1F44",
+  "theme_color": "#0A1F44",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

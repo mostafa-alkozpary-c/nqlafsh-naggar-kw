@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- =========================================================
+       إعدادات أكواد جوجل المخصصة (Google Ads / GA4 / GTM)
+       استبدل المعرفات التالية بمعرفات حسابك الفعلية قبل النشر:
+       1) GTM-XXXXXXX -> معرف Google Tag Manager
+       2) G-XXXXXXXXXX -> معرف Google Analytics 4
+       3) AW-XXXXXXXXXX -> معرف إعلانات جوجل (Google Ads)
+       4) AW-XXXXXXXXXX/CONVERSION_LABEL -> رمز تتبع تحويل الاتصال الهاتفي
+       ========================================================= -->
+  <script>
+    window.NOOR_GOOGLE_CONFIG = {
+      GTM_ID: 'GTM-XXXXXXX',
+      GA4_ID: 'G-XXXXXXXXXX',
+      GADS_ID: 'AW-XXXXXXXXXX',
+      GADS_CALL_CONVERSION: 'AW-XXXXXXXXXX/CONVERSION_LABEL',
+      PHONE_DISPLAY: '99082626',
+      PHONE_E164: '+96599082626'
+    };
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+  </script>
+
+  <!-- Google Tag Manager (GTM) -->
+  <script>
+    (function(w,d,s,l,i){
+      if (!i || i === 'GTM-XXXXXXX') return;
+      w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true; j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer', window.NOOR_GOOGLE_CONFIG.GTM_ID);
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google tag (gtag.js) - Google Ads & Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', window.NOOR_GOOGLE_CONFIG.GA4_ID, {
+      send_page_view: true,
+      country: 'KW',
+      language: 'ar'
+    });
+    gtag('config', window.NOOR_GOOGLE_CONFIG.GADS_ID);
+    /* تتبع تحويلات المكالمات الهاتفية من الموقع لإعلانات جوجل */
+    gtag('config', window.NOOR_GOOGLE_CONFIG.GADS_CALL_CONVERSION, {
+      phone_conversion_number: window.NOOR_GOOGLE_CONFIG.PHONE_DISPLAY
+    });
+
+    /* دالة تسجيل نقرات الاتصال كتحويل رسمي في إعلانات جوجل */
+    function gtag_report_conversion(url, callLocation) {
+      var callback = function () {
+        if (typeof url !== 'undefined' && url) {
+          window.location = url;
+        }
+      };
+      window.dataLayer.push({
+        event: 'phone_call_click',
+        call_location: callLocation || 'cta_button',
+        phone_number: window.NOOR_GOOGLE_CONFIG.PHONE_DISPLAY
+      });
+      gtag('event', 'click_to_call', {
+        event_category: 'conversion',
+        event_label: callLocation || 'cta_button',
+        phone_number: window.NOOR_GOOGLE_CONFIG.PHONE_DISPLAY
+      });
+      gtag('event', 'conversion', {
+        send_to: window.NOOR_GOOGLE_CONFIG.GADS_CALL_CONVERSION,
+        event_callback: callback
+      });
+      return true;
+    }
+  </script>
+
+  <!-- Primary SEO Meta Tags -->
+  <title>شركة نور الحسين لنقل العفش بالكويت | نجار فك وتركيب أثاث وتغليف احترافي 99082626</title>
+  <meta name="description" content="شركة نور الحسين لنقل وتغليف العفش بالكويت وخدمات النجارة المتخصصة في فك وتركيب غرف النوم والأثاث والمطابخ وإيكيا وميداس مع شاحنات مغلقة مجهزة تغطي جميع مناطق الكويت. اتصل الآن: 99082626">
+  <meta name="keywords" content="نقل عفش الكويت, شركة نقل عفش بالكويت, نور الحسين لنقل العفش, نقل اثاث الكويت, نجار نقل عفش الكويت, نجار فك وتركيب اثاث, تغليف عفش الكويت, نقل عفش حولي, نقل عفش السالمية, نقل عفش الفروانية, نقل عفش الجهراء, نقل عفش الاحمدي, نقل عفش مبارك الكبير, نقل عفش العاصمة, هاف لوري نقل عفش, نجار غرف نوم الكويت, نجار ايكيا الكويت, 99082626">
+  <meta name="author" content="شركة نور الحسين لنقل العفش والنجارة">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="theme-color" content="#0A1F44">
+  <meta name="format-detection" content="telephone=yes">
+
+  <!-- Local Geo SEO for Kuwait -->
+  <meta name="geo.region" content="KW">
+  <meta name="geo.placename" content="Kuwait">
+  <meta name="geo.position" content="29.3759;47.9774">
+  <meta name="ICBM" content="29.3759, 47.9774">
+
+  <!-- Canonical & Alternates -->
+  <link rel="canonical" href="https://nooralhusein.com/">
+  <link rel="alternate" hreflang="ar-kw" href="https://nooralhusein.com/">
+  <link rel="alternate" hreflang="ar" href="https://nooralhusein.com/">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_KW">
+  <meta property="og:site_name" content="شركة نور الحسين لنقل العفش والنجارة">
+  <meta property="og:title" content="شركة نور الحسين لنقل العفش بالكويت | نجار فك وتركيب أثاث 99082626">
+  <meta property="og:description" content="نقل وتغليف العفش وفك وتركيب الأثاث بأيدي نجارين محترفين وشاحنات مغلقة في جميع محافظات الكويت. اتصل الآن على 99082626.">
+  <meta property="og:url" content="https://nooralhusein.com/">
+  <meta property="og:image" content="https://nooralhusein.com/assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="714">
+  <meta property="og:image:alt" content="شاحنة وفريق شركة نور الحسين لنقل وتغليف العفش بالكويت 99082626">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="شركة نور الحسين لنقل العفش والنجارة بالكويت | 99082626">
+  <meta name="twitter:description" content="نقل عفش متكامل، تغليف احترافي، ونجار فك وتركيب غرف النوم وإيكيا في جميع مناطق الكويت. اتصل: 99082626">
+  <meta name="twitter:image" content="https://nooralhusein.com/assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg">
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Preload Hero LCP Image & Fonts -->
+  <link rel="preload" as="image" href="assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Structured Data (JSON-LD) for Maximum Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["MovingCompany", "HomeAndConstructionBusiness", "LocalBusiness"],
+        "@id": "https://nooralhusein.com/#organization",
+        "name": "شركة نور الحسين لنقل العفش والنجارة",
+        "alternateName": ["نور الحسين لنقل وتغليف العفش", "Noor Al-Husein Furniture Moving"],
+        "url": "https://nooralhusein.com/",
+        "telephone": "+96599082626",
+        "image": [
+          "https://nooralhusein.com/assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg",
+          "https://nooralhusein.com/assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg",
+          "https://nooralhusein.com/assets/images/noor-al-husein-furniture-transport-team-kuwait.jpg",
+          "https://nooralhusein.com/assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg"
+        ],
+        "description": "شركة متخصصة في نقل وتغليف العفش والأثاث المنزلي والمكتبي بالكويت مع فريق نجارين محترفين لفك وتركيب غرف النوم والدواليب والمطابخ وأثاث إيكيا وميداس باستخدام شاحنات مغلقة مجهزة.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "مدينة الكويت",
+          "addressRegion": "الكويت",
+          "addressCountry": "KW"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "العاصمة - الكويت" },
+          { "@type": "City", "name": "حولي" },
+          { "@type": "City", "name": "السالمية" },
+          { "@type": "City", "name": "الفروانية" },
+          { "@type": "City", "name": "الأحمدي" },
+          { "@type": "City", "name": "الجهراء" },
+          { "@type": "City", "name": "مبارك الكبير" },
+          { "@type": "City", "name": "صباح السالم" },
+          { "@type": "City", "name": "الجابرية" },
+          { "@type": "City", "name": "المنقف" },
+          { "@type": "City", "name": "خيطان" }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+96599082626",
+          "contactType": "customer service",
+          "areaServed": "KW",
+          "availableLanguage": ["Arabic", "English"]
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "خدمات نقل العفش والنجارة بالكويت",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "نقل عفش المنازل والفلل والشقق بالكويت",
+                "description": "نقل الأثاث المنزلي بشاحنات مغلقة مجهزة وفريق عمالة مدربة بزي رسمي موحد."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "نجار فك وتركيب غرف النوم والأثاث",
+                "description": "نجارون متخصصون في فك وتركيب غرف النوم، الخزائن، الدواليب، أثاث إيكيا وميداس، الستائر والمكاتب."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "تغليف العفش بالبابلز والاسترتش والكراتين",
+                "description": "تغليف محكم للأثاث والكنب والأجهزة والزجاج باستخدام رولات الفقاعات والاسترتش والكراتين المقواة."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "نقل أثاث المكاتب والشركات",
+                "description": "فك وتغليف ونقل وترتيب الأثاث المكتبي وخزائن الملفات وطاولات الاجتماعات."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nooralhusein.com/#website",
+        "url": "https://nooralhusein.com/",
+        "name": "شركة نور الحسين لنقل العفش والنجارة - الكويت",
+        "inLanguage": "ar-KW",
+        "publisher": { "@id": "https://nooralhusein.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nooralhusein.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ما الخدمات التي تقدمها شركة نور الحسين لنقل العفش بالكويت؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "تقدم شركة نور الحسين خدمات متكاملة تشمل فك وتركيب الأثاث على يد نجار متخصص، والتغليف الاحترافي بالبابلز والاسترتش والكراتين المقواة، والتحميل والنقل عبر شاحنات مغلقة مجهزة لجميع مناطق الكويت، وإعادة التركيب والترتيب في الموقع الجديد."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يتوفر لديكم نجار متخصص لفك وتركيب غرف النوم وأثاث إيكيا وميداس؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، يضم فريق شركة نور الحسين نجارين محترفين مجهزين بأحدث المعدات والأدوات الكهربائية لفك وتركيب جميع أنواع غرف النوم، الدواليب، الخزائن، السراير، أثاث إيكيا وميداس، والمكاتب والستائر بدقة عالية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف يتم حماية الأثاث والكنب والزجاج أثناء النقل؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نستخدم خامات تغليف متعددة الطبقات تشمل رولات الفقاعات الهوائية (بابلز)، ورولات النايلون الاسترتش لحماية الكنب والمراتب والأخشاب من الغبار والخدوش، بالإضافة إلى كراتين مقواة مخصصة للمقتنيات الدقيقة والأواني."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تغطي شركة نور الحسين جميع محافظات ومناطق الكويت؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، تغطي سيارات وفريق شركة نور الحسين جميع محافظات الكويت: العاصمة، حولي، الفروانية، الأحمدي، الجهراء، ومبارك الكبير وكافة الضواحي والمناطق السكنية والتجارية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف يمكنني طلب خدمة نقل العفش أو النجار من شركة نور الحسين؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يمكنك التواصل معنا مباشرة عبر الاتصال الهاتفي على الرقم 99082626 للتحدث مع فريقنا وتحديد تفاصيل النقل أو النجارة المطلوبة."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Custom Interactive Cursor (Desktop / Fine Pointer Only) -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <span class="custom-cursor-label" id="custom-cursor-label"></span>
+  </div>
+  <div id="custom-cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" data-cursor="interactive" aria-label="شركة نور الحسين لنقل العفش والنجارة">
+        <span class="brand-emblem">
+          <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M12 24 L32 12 L52 24 V46 C52 49.3 49.3 52 46 52 H18 C14.7 52 12 49.3 12 46 Z" stroke="#FBBF24" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M22 32 H42 M22 40 H34" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="44" cy="40" r="5" fill="#FBBF24"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">شركة نور الحسين</strong>
+          <small class="brand-sub">نقل وتغليف العفش ونجار أثاث بالكويت</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#services" data-cursor="interactive">الخدمات</a>
+        <a href="#carpenter" data-cursor="interactive">قسم النجارة</a>
+        <a href="#process" data-cursor="interactive">خطوات العمل</a>
+        <a href="#gallery" data-cursor="interactive">معرض الأعمال</a>
+        <a href="#areas" data-cursor="interactive">مناطق الكويت</a>
+        <a href="#faq" data-cursor="interactive">أسئلة شائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+96599082626"
+           class="btn btn-call-header magnetic"
+           data-call-cta="header_cta"
+           data-cursor="call"
+           aria-label="اتصل بشركة نور الحسين على الرقم 99082626">
+          <span class="phone-icon-pulse" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+            </svg>
+          </span>
+          <span class="btn-call-text">
+            <small>اتصل الآن</small>
+            <strong dir="ltr">99082626</strong>
+          </span>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="قائمة الجوال">
+        <a href="#services">الخدمات الأساسية</a>
+        <a href="#carpenter">نجار فك وتركيب الأثاث</a>
+        <a href="#process">خطوات نقل العفش</a>
+        <a href="#gallery">صور أعمالنا بالكويت</a>
+        <a href="#areas">جميع مناطق الكويت</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="tel:+96599082626" class="btn btn-call-primary full-width" data-call-cta="mobile_drawer">
+          <span>اتصل مباشرة: <strong dir="ltr">99082626</strong></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-mesh" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-row">
+            <span class="badge-kuwait">
+              <span class="status-dot" aria-hidden="true"></span>
+              خدمة نقل عفش ونجارة متكاملة في جميع محافظات الكويت
+            </span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            <span class="text-gradient-gold">شركة نور الحسين</span>
+            لنقل وتغليف العفش ونجار فك وتركيب الأثاث بالكويت
+          </h1>
+
+          <p class="hero-lead">
+            ننقل أثاث منزلك أو مكتبك بعناية فائقة واحترافية ميدانية عالية؛ فريق عمل متكامل بزي موحد،
+            <strong>نجارون متخصصون</strong> لفك وتركيب غرف النوم وإيكيا والمطابخ، وتغليف محكم بالبابلز
+            والاسترتش والكراتين داخل <strong>شاحنات مغلقة مجهزة</strong> لحماية مقتنياتك من الأتربة والحرارة.
+          </p>
+
+          <!-- Direct Call Hero CTA Box -->
+          <div class="hero-cta-panel">
+            <a href="tel:+96599082626"
+               class="btn btn-hero-call magnetic"
+               data-call-cta="hero_primary"
+               data-cursor="call">
+              <span class="call-btn-glow" aria-hidden="true"></span>
+              <span class="call-btn-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                </svg>
+              </span>
+              <span class="call-btn-labels">
+                <span class="call-btn-kicker">اضغط للاتصال المباشر بالمسؤول</span>
+                <strong class="call-btn-number" dir="ltr">99082626</strong>
+              </span>
+              <span class="call-btn-arrow" aria-hidden="true">←</span>
+            </a>
+
+            <button type="button"
+                    class="btn btn-copy-phone"
+                    id="copy-phone-btn"
+                    data-cursor="interactive"
+                    aria-label="نسخ رقم الهاتف 99082626">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>نسخ الرقم</span>
+            </button>
+          </div>
+
+          <!-- Hero Feature Pills -->
+          <ul class="hero-pillars" aria-label="مميزات شركة نور الحسين">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>شاحنات مغلقة ومبطنة من الداخل</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>نجار محترف لجميع أنواع الأثاث</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>تغليف كامل بالبابلز والكراتين</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>تغطية شاملة لكافة محافظات الكويت</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hero Visual Showcase with Interactive Thumbnail Switcher -->
+        <div class="hero-visual">
+          <div class="hero-frame" data-cursor="view">
+            <img id="hero-main-img"
+                 src="assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-moving-truck-packing-kuwait-sm.jpg 640w, assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg 1280w"
+                 sizes="(max-width: 768px) 100vw, 50vw"
+                 alt="شاحنة شركة نور الحسين لنقل وتغليف العفش بالكويت 99082626 أمام المنزل مع فريق التغليف"
+                 width="1280"
+                 height="714"
+                 fetchpriority="high"
+                 decoding="sync">
+
+            <div class="hero-floating-card top-card">
+              <span class="floating-badge-icon" aria-hidden="true">🚛</span>
+              <div>
+                <strong>أسطول شاحنات نور الحسين</strong>
+                <small>نقل آمن ومرتب في كل مناطق الكويت</small>
+              </div>
+            </div>
+
+            <a href="tel:+96599082626"
+               class="hero-floating-call-pill"
+               data-call-cta="hero_image_badge"
+               data-cursor="call">
+              <span class="pulse-ring-sm" aria-hidden="true"></span>
+              <span>تواصل مباشر: <strong dir="ltr">99082626</strong></span>
+            </a>
+          </div>
+
+          <!-- Mini Preview Switcher on Hero -->
+          <div class="hero-switcher" role="group" aria-label="تبديل صور خدمات نور الحسين">
+            <button type="button"
+                    class="hero-thumb active"
+                    data-hero-src="assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg"
+                    data-hero-alt="شاحنة شركة نور الحسين لنقل وتغليف العفش بالكويت 99082626"
+                    data-cursor="interactive">
+              <img src="assets/images/noor-al-husein-moving-truck-packing-kuwait-sm.jpg" alt="شاحنة نور الحسين" width="640" height="357">
+              <span>الشاحنة والتغليف</span>
+            </button>
+            <button type="button"
+                    class="hero-thumb"
+                    data-hero-src="assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg"
+                    data-hero-alt="نجار شركة نور الحسين أثناء فك وتركيب غرف النوم والخزائن بالكويت"
+                    data-cursor="interactive">
+              <img src="assets/images/noor-al-husein-carpenter-wardrobe-kuwait-sm.jpg" alt="نجار فك وتركيب" width="640" height="357">
+              <span>نجار فك وتركيب</span>
+            </button>
+            <button type="button"
+                    class="hero-thumb"
+                    data-hero-src="assets/images/noor-al-husein-indoor-sofa-moving-kuwait.jpg"
+                    data-hero-alt="فريق شركة نور الحسين بالزي الموحد ينقل الكنب المغلف داخل المنزل"
+                    data-cursor="interactive">
+              <img src="assets/images/noor-al-husein-indoor-sofa-moving-kuwait-sm.jpg" alt="فريق النقل" width="640" height="357">
+              <span>نقل بعناية</span>
+            </button>
+            <button type="button"
+                    class="hero-thumb"
+                    data-hero-src="assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg"
+                    data-hero-alt="تغليف الكنب والأثاث بالبابلز والاسترتش والكراتين من شركة نور الحسين"
+                    data-cursor="interactive">
+              <img src="assets/images/noor-al-husein-bubble-wrap-packing-kuwait-sm.jpg" alt="تغليف الأثاث" width="640" height="357">
+              <span>تغليف احترافي</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE CALL INTENT BUILDER ==================== -->
+    <section class="intent-builder-section" aria-labelledby="intent-title">
+      <div class="container">
+        <div class="intent-card reveal">
+          <div class="intent-header">
+            <span class="section-eyebrow">تجهيز طلبك بنقرة واحدة</span>
+            <h2 id="intent-title">اختر الخدمة التي تحتاجها الآن واتصل مباشرة بالفريق المختص</h2>
+            <p>حدّد نوع الخدمة ومحافظتك في الكويت لنجهز لك المكالمة المباشرة مع مشرف الفريق بنقرة واحدة</p>
+          </div>
+
+          <div class="intent-grid">
+            <div class="intent-step">
+              <span class="intent-step-label">1. ما الخدمة المطلوبة؟</span>
+              <div class="chip-group" id="intent-service-chips" role="radiogroup" aria-label="اختر نوع الخدمة">
+                <button type="button" class="intent-chip active" data-service="نقل عفش شقة أو منزل متكامل" data-cursor="interactive">🏠 نقل عفش منزل / شقة</button>
+                <button type="button" class="intent-chip" data-service="نقل فيلا بالكامل مع التغليف" data-cursor="interactive">🏡 نقل فيلا بالكامل</button>
+                <button type="button" class="intent-chip" data-service="نجار فك وتركيب غرف نوم وخزائن" data-cursor="interactive">🪚 نجار غرف نوم ودواليب</button>
+                <button type="button" class="intent-chip" data-service="نجار تركيب وفك أثاث إيكيا وميداس" data-cursor="interactive">🛠️ نجار إيكيا وميداس</button>
+                <button type="button" class="intent-chip" data-service="تغليف أثاث وكراتين وحماية" data-cursor="interactive">📦 تغليف شامل وكراتين</button>
+                <button type="button" class="intent-chip" data-service="نقل أثاث مكتب أو شركة" data-cursor="interactive">🏢 نقل مكاتب وشركات</button>
+              </div>
+            </div>
+
+            <div class="intent-step">
+              <span class="intent-step-label">2. اختر محافظتك بالكويت:</span>
+              <div class="chip-group" id="intent-area-chips" role="radiogroup" aria-label="اختر المحافظة">
+                <button type="button" class="intent-chip active" data-area="حولي والسالمية" data-cursor="interactive">حولي والسالمية</button>
+                <button type="button" class="intent-chip" data-area="العاصمة" data-cursor="interactive">العاصمة</button>
+                <button type="button" class="intent-chip" data-area="الفروانية" data-cursor="interactive">الفروانية</button>
+                <button type="button" class="intent-chip" data-area="الأحمدي" data-cursor="interactive">الأحمدي</button>
+                <button type="button" class="intent-chip" data-area="مبارك الكبير" data-cursor="interactive">مبارك الكبير</button>
+                <button type="button" class="intent-chip" data-area="الجهراء" data-cursor="interactive">الجهراء</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="intent-result-bar">
+            <div class="intent-summary">
+              <span class="summary-pulse" aria-hidden="true"></span>
+              <div>
+                <small>اختيارك الحالي:</small>
+                <strong id="intent-summary-text">نقل عفش شقة أو منزل متكامل — منطقة حولي والسالمية</strong>
+              </div>
+            </div>
+            <a href="tel:+96599082626"
+               id="intent-call-btn"
+               class="btn btn-intent-call magnetic"
+               data-call-cta="intent_builder"
+               data-cursor="call">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+              <span>اطلب هذه الخدمة هاتفياً: <strong dir="ltr">99082626</strong></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE SERVICES EXPLORER ==================== -->
+    <section id="services" class="section services-section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">خدمات متكاملة تحت سقف واحد</span>
+          <h2 id="services-title">خدمات شركة نور الحسين لنقل العفش والنجارة بالكويت</h2>
+          <p>نجمع بين خبرة النقل المنظم ومهارة النجارة الدقيقة والتغليف المحكم لنمنح أثاثك أعلى درجات العناية.</p>
+        </div>
+
+        <!-- Tabs Switcher -->
+        <div class="service-tabs reveal" role="tablist" aria-label="أقسام الخدمات">
+          <button type="button" class="service-tab active" role="tab" aria-selected="true" data-tab="moving" data-cursor="interactive">
+            <span class="tab-icon" aria-hidden="true">🚛</span>
+            <span>نقل العفش المتكامل</span>
+          </button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="carpentry" data-cursor="interactive">
+            <span class="tab-icon" aria-hidden="true">🪚</span>
+            <span>نجار فك وتركيب الأثاث</span>
+          </button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-tab="packing" data-cursor="interactive">
+            <span class="tab-icon" aria-hidden="true">📦</span>
+            <span>التغليف الاحترافي والحماية</span>
+          </button>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="service-panels reveal">
+          <!-- Panel 1: Moving -->
+          <article class="service-panel active" id="panel-moving" role="tabpanel">
+            <div class="panel-media" data-cursor="view">
+              <img src="assets/images/noor-al-husein-furniture-transport-team-kuwait.jpg"
+                   srcset="assets/images/noor-al-husein-furniture-transport-team-kuwait-sm.jpg 640w, assets/images/noor-al-husein-furniture-transport-team-kuwait.jpg 1280w"
+                   sizes="(max-width: 900px) 100vw, 50vw"
+                   alt="فريق شركة نور الحسين يحمل الكنب المغلف والكراتين إلى شاحنة النقل المغلقة بالكويت"
+                   width="1280" height="714" loading="lazy" decoding="async">
+              <span class="media-tag">شاحنات مغلقة ومجهزة 99082626</span>
+            </div>
+            <div class="panel-body">
+              <h3>نقل عفش المنازل والفلل والمكاتب بالكويت</h3>
+              <p>
+                يتولى فريق <strong>نور الحسين</strong> نقل جميع قطع الأثاث الثقيلة والحساسة من داخل الغرف حتى
+                ترتيبها داخل شاحنات نقل مغلقة ومبطنة، مع تنظيم متقن يمنع الاحتكاك أو التحرك أثناء السير على طرق الكويت.
+              </p>
+              <ul class="panel-features">
+                <li>فريق عمل متخصص بزي موحد ومدرب على حمل الأثاث الثقيل في الممرات والسلالم والمصاعد.</li>
+                <li>شاحنات صندوقية مغلقة (هاف لوري وونيتات مجهزة) تحمي العفش من الشمس والغبار.</li>
+                <li>نقل الشقق، الفلل، الدواوين، المكاتب الإدارية، والمحلات التجارية.</li>
+                <li>إعادة توزيع وترتيب قطع الأثاث والكنب داخل المنزل الجديد حسب رغبتك.</li>
+              </ul>
+              <div class="panel-cta-row">
+                <a href="tel:+96599082626" class="btn btn-call-primary magnetic" data-call-cta="service_tab_moving" data-cursor="call">
+                  <span>اتصل لنقل العفش: <strong dir="ltr">99082626</strong></span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Panel 2: Carpentry -->
+          <article class="service-panel" id="panel-carpentry" role="tabpanel" hidden>
+            <div class="panel-media" data-cursor="view">
+              <img src="assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg"
+                   srcset="assets/images/noor-al-husein-carpenter-wardrobe-kuwait-sm.jpg 640w, assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg 1280w"
+                   sizes="(max-width: 900px) 100vw, 50vw"
+                   alt="نجار شركة نور الحسين يقوم بفك وتركيب دولاب وغرفة نوم خشب بأدوات احترافية بالكويت"
+                   width="1280" height="714" loading="lazy" decoding="async">
+              <span class="media-tag">نجارون مهرة بأدوات حديثة</span>
+            </div>
+            <div class="panel-body">
+              <h3>نجار متخصص لفك وتركيب غرف النوم والأثاث</h3>
+              <p>
+                نمتلك قسم نجارة متخصص مزود بأحدث الدريلات والمعدات الدقيقة لفك الأثاث دون إتلاف
+                المفصلات أو الخشب، وترقيم كل قطعة وبراغيها بدقة لإعادة تركيبها بشكل متوازن ومتين.
+              </p>
+              <ul class="panel-features">
+                <li>فك وتركيب غرف النوم الرئيسية وغرف الأطفال والدواليب الكبيرة والسحاب.</li>
+                <li>خبرة عالية في التعامل مع أثاث إيكيا (IKEA) وميداس وأبيات والموديلات الحديثة والكلاسيك.</li>
+                <li>فك وتركيب الستائر، الشاشات، الطاولات، طاولات الطعام، وخزائن المطبخ.</li>
+                <li>معايرة أبواب الدواليب والمفصلات وضبط استقامتها بعد التركيب.</li>
+              </ul>
+              <div class="panel-cta-row">
+                <a href="tel:+96599082626" class="btn btn-call-primary magnetic" data-call-cta="service_tab_carpentry" data-cursor="call">
+                  <span>اطلب النجار الآن: <strong dir="ltr">99082626</strong></span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Panel 3: Packing -->
+          <article class="service-panel" id="panel-packing" role="tabpanel" hidden>
+            <div class="panel-media" data-cursor="view">
+              <img src="assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg"
+                   srcset="assets/images/noor-al-husein-bubble-wrap-packing-kuwait-sm.jpg 640w, assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg 1280w"
+                   sizes="(max-width: 900px) 100vw, 50vw"
+                   alt="فريق شركة نور الحسين يغلف الكنب بالبابلز والاسترتش ويحكم إغلاق الكراتين في الكويت"
+                   width="1280" height="714" loading="lazy" decoding="async">
+              <span class="media-tag">خامات تغليف متعددة الطبقات</span>
+            </div>
+            <div class="panel-body">
+              <h3>تغليف احترافي للأثاث والكنب والزجاج والكراتين</h3>
+              <p>
+                التغليف السليم هو خط الدفاع الأول عن أثاثك؛ لذلك نغلف كل قطعة حسب طبيعتها باستخدام خامات
+                عالية المتانة تحمي الأقمشة الفاتحة والأخشاب اللامعة والقطع الزجاجية والمقتنيات الحساسة.
+              </p>
+              <ul class="panel-features">
+                <li>تغليف الكنب والمجالس والمراتب بطبقات متينة من الاسترتش والنايلون العازل للأتربة.</li>
+                <li>تبطين الزوايا الخشبية والأجهزة الكهربائية والزجاج برولات الفقاعات الهوائية (بابلز).</li>
+                <li>تعبئة الأغراض والأدوات والملابس في كراتين مقواة مخصصة ومحكمة الإغلاق.</li>
+                <li>ترقيم وتصنيف الكراتين لسهولة التفريغ والترتيب داخل كل غرفة.</li>
+              </ul>
+              <div class="panel-cta-row">
+                <a href="tel:+96599082626" class="btn btn-call-primary magnetic" data-call-cta="service_tab_packing" data-cursor="call">
+                  <span>اتصل لخدمة التغليف: <strong dir="ltr">99082626</strong></span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEDICATED CARPENTER SPOTLIGHT ==================== -->
+    <section id="carpenter" class="section carpenter-section" aria-labelledby="carpenter-title">
+      <div class="container carpenter-grid">
+        <div class="carpenter-images reveal">
+          <figure class="carpenter-img-main" data-cursor="view">
+            <img src="assets/images/noor-al-husein-bedroom-carpenter-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-bedroom-carpenter-kuwait-sm.jpg 640w, assets/images/noor-al-husein-bedroom-carpenter-kuwait.jpg 1280w"
+                 sizes="(max-width: 900px) 100vw, 48vw"
+                 alt="نجارون محترفون من شركة نور الحسين يركبون سرير خشب وخزانة بدريل كهربائي بالكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+          </figure>
+          <figure class="carpenter-img-sub" data-cursor="view">
+            <img src="assets/images/noor-al-husein-wood-furniture-wrapping-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-wood-furniture-wrapping-kuwait-sm.jpg 640w, assets/images/noor-al-husein-wood-furniture-wrapping-kuwait.jpg 1280w"
+                 sizes="(max-width: 900px) 80vw, 28vw"
+                 alt="تغليف قطعة أثاث خشبية بالاسترتش والفقاعات بجانب شاحنة نور الحسين 99082626"
+                 width="1280" height="714" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="carpenter-content reveal">
+          <span class="section-eyebrow light">قسم النجارة وفك وتركيب الأثاث</span>
+          <h2 id="carpenter-title">نجار أثاث محترف مع كل عملية نقل — دقة في الفك وإتقان في التركيب</h2>
+          <p>
+            كثير من تلف الأثاث لا يحدث في الطريق، بل أثناء الفك العشوائي أو التركيب غير المتقن.
+            في <strong>شركة نور الحسين</strong> يتولى النجار المتخصص فك غرف النوم، الخزائن الكبيرة، الأسرة،
+            المطابخ، والستائر بأدوات كهربائية دقيقة ومعايرة الأبواب والمجاري عند التركيب.
+          </p>
+
+          <div class="carpenter-cards">
+            <div class="mini-card">
+              <strong>فك وتركيب غرف النوم</strong>
+              <span>دواليب مفصلية وسحاب، سراير، تسريحات وكومودينات بجميع مقاساتها.</span>
+            </div>
+            <div class="mini-card">
+              <strong>تركيب أثاث إيكيا وميداس</strong>
+              <span>خبرة في الكتالوجات والأنظمة الحديثة للمنازل والمكاتب.</span>
+            </div>
+            <div class="mini-card">
+              <strong>الأبواب والستائر والمطابخ</strong>
+              <span>تركيب الستائر والشاشات والرفوف وخزائن المطابخ بعناية تامة.</span>
+            </div>
+            <div class="mini-card">
+              <strong>ترتيب وتثبيت متكامل</strong>
+              <span>صناديق عدة منظمة لحفظ المسامير والمفصلات دون فقدان أي قطعة.</span>
+            </div>
+          </div>
+
+          <div class="carpenter-cta">
+            <a href="tel:+96599082626" class="btn btn-gold-glow magnetic" data-call-cta="carpenter_spotlight" data-cursor="call">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+              <span>تحدث مع قسم النجارة والنقل: <strong dir="ltr">99082626</strong></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4-STEP PROCESS ==================== -->
+    <section id="process" class="section process-section" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">منهجية عمل منظمة</span>
+          <h2 id="process-title">كيف ينقل فريق نور الحسين عفشك خطوة بخطوة؟</h2>
+          <p>تسلسل مدروس يحافظ على نظافة منزلك وسلامة كل قطعة من البداية حتى الاستقرار في المكان الجديد.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <div class="process-num">01</div>
+            <div class="process-thumb">
+              <img src="assets/images/noor-al-husein-carpenter-wardrobe-kuwait-sm.jpg"
+                   alt="الخطوة الأولى فك الأثاث وغرف النوم بواسطة نجار شركة نور الحسين"
+                   width="640" height="357" loading="lazy" decoding="async">
+            </div>
+            <h3>الفك الهندسي والترقيم</h3>
+            <p>يبدأ النجار بفك غرف النوم والدواليب والستائر باستخدام معدات متخصصة مع تجميع القطع المعدنية بشكل منظم.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <div class="process-num">02</div>
+            <div class="process-thumb">
+              <img src="assets/images/noor-al-husein-furniture-protection-packing-sm.jpg"
+                   alt="الخطوة الثانية تغليف الأثاث بالبابلز والاسترتش والكراتين"
+                   width="640" height="357" loading="lazy" decoding="async">
+            </div>
+            <h3>التغليف متعدد الطبقات</h3>
+            <p>تغليف الكنب والأخشاب والزجاج برولات الاسترتش والفقاعات الهوائية وتعبئة المقتنيات في كراتين مقواة.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <div class="process-num">03</div>
+            <div class="process-thumb">
+              <img src="assets/images/noor-al-husein-moving-boxes-kuwait-sm.jpg"
+                   alt="الخطوة الثالثة تحميل العفش في شاحنات نور الحسين المغلقة بالكويت"
+                   width="640" height="357" loading="lazy" decoding="async">
+            </div>
+            <h3>التحميل والرصّ الآمن</h3>
+            <p>نقل الكراتين والقطع المغلفة بانتظام داخل شاحنات نور الحسين المغلقة وترتيبها بأسلوب يحميها أثناء التحرك.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <div class="process-num">04</div>
+            <div class="process-thumb">
+              <img src="assets/images/noor-al-husein-living-room-moving-kuwait-sm.jpg"
+                   alt="الخطوة الرابعة توصيل وتركيب الأثاث في المنزل الجديد بالكويت"
+                   width="640" height="357" loading="lazy" decoding="async">
+            </div>
+            <h3>التنزيل وإعادة التركيب</h3>
+            <p>إنزال العفش وإعادة تركيب الغرف والمفروشات في أماكنها المحددة بمنزلك الجديد وجمع مخلفات التغليف.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REAL WORK GALLERY ==================== -->
+    <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">صور حقيقية من أعمالنا الميدانية</span>
+          <h2 id="gallery-title">شاهد فريق وشاحنات شركة نور الحسين على أرض الواقع</h2>
+          <p>لقطات فعلية لأسطول شاحناتنا المغلقة، طاقم العمل بالزي الموحد، وعمليات الفك والتغليف في الكويت.</p>
+        </div>
+
+        <div class="gallery-filters reveal" role="tablist" aria-label="تصفية معرض الصور">
+          <button type="button" class="filter-btn active" data-filter="all" data-cursor="interactive">جميع الصور (11)</button>
+          <button type="button" class="filter-btn" data-filter="trucks" data-cursor="interactive">الشاحنات والنقل</button>
+          <button type="button" class="filter-btn" data-filter="carpentry" data-cursor="interactive">النجارة والفك والتركيب</button>
+          <button type="button" class="filter-btn" data-filter="packing" data-cursor="interactive">التغليف والكراتين</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item reveal" data-category="trucks" data-cursor="view">
+            <img src="assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-moving-truck-packing-kuwait-sm.jpg 640w, assets/images/noor-al-husein-moving-truck-packing-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="شاحنة شركة نور الحسين لنقل وتغليف العفش 99082626 أمام فيلا بالكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>تجهيز وتغليف الأثاث أمام المنزل بجانب شاحنة نور الحسين</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="trucks" data-cursor="view">
+            <img src="assets/images/noor-al-husein-furniture-transport-team-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-furniture-transport-team-kuwait-sm.jpg 640w, assets/images/noor-al-husein-furniture-transport-team-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="طاقم شركة نور الحسين يحملون الأثاث المغلف داخل الشاحنة بالكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>فريق متكامل لتحميل الكنب والكراتين بعناية داخل الشاحنة</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="carpentry" data-cursor="view">
+            <img src="assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-carpenter-wardrobe-kuwait-sm.jpg 640w, assets/images/noor-al-husein-carpenter-wardrobe-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="نجار فك وتركيب غرف النوم والدواليب شركة نور الحسين الكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>نجارون متخصصون لفك وتركيب الخزائن وغرف النوم</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="carpentry" data-cursor="view">
+            <img src="assets/images/noor-al-husein-bedroom-carpenter-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-bedroom-carpenter-kuwait-sm.jpg 640w, assets/images/noor-al-husein-bedroom-carpenter-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="تركيب سرير خشبي وأبواب دولاب باستخدام دريل كهربائي وعدة نجارة متكاملة"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>تركيب الأسرة وضبط المفصلات بأدوات نجارة احترافية</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="packing" data-cursor="view">
+            <img src="assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-bubble-wrap-packing-kuwait-sm.jpg 640w, assets/images/noor-al-husein-bubble-wrap-packing-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="تغليف الكنب برولات الاسترتش والفقاعات الهوائية وتجهيز الكراتين"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>تغليف شامل للكنب والمفروشات بالبابلز والاسترتش</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="packing" data-cursor="view">
+            <img src="assets/images/noor-al-husein-indoor-sofa-moving-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-indoor-sofa-moving-kuwait-sm.jpg 640w, assets/images/noor-al-husein-indoor-sofa-moving-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="عمال شركة نور الحسين لنقل وتغليف العفش 99082626 يحملون كنبة مغلفة داخل الصالة"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>طاقم نور الحسين بالزي الرسمي أثناء حمل الكنب المغلف</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="trucks" data-cursor="view">
+            <img src="assets/images/noor-al-husein-moving-boxes-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-moving-boxes-kuwait-sm.jpg 640w, assets/images/noor-al-husein-moving-boxes-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="نقل كراتين نور الحسين والكنب المغلف إلى شاحنة النقل بالكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>تنظيم وترتيب الكراتين والقطع المغلفة داخل الشاحنة</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="trucks" data-cursor="view">
+            <img src="assets/images/noor-al-husein-kuwait-furniture-movers.jpg"
+                 srcset="assets/images/noor-al-husein-kuwait-furniture-movers-sm.jpg 640w, assets/images/noor-al-husein-kuwait-furniture-movers.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="سيارة شركة نور الحسين لنقل وتغليف العفش 99082626 في شوارع الكويت"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>جاهزية تامة للنقل في جميع مناطق ومحافظات الكويت</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="packing" data-cursor="view">
+            <img src="assets/images/noor-al-husein-wood-furniture-wrapping-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-wood-furniture-wrapping-kuwait-sm.jpg 640w, assets/images/noor-al-husein-wood-furniture-wrapping-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="تغليف بوفيه وخزانة خشب بالبابلز والاسترتش أمام شاحنة نور الحسين"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>حماية الأخشاب والزوايا بطبقات البابلز والاسترتش المتين</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="packing" data-cursor="view">
+            <img src="assets/images/noor-al-husein-furniture-protection-packing.jpg"
+                 srcset="assets/images/noor-al-husein-furniture-protection-packing-sm.jpg 640w, assets/images/noor-al-husein-furniture-protection-packing.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="فريق التغليف يجهز الكراتين ويغلف الأثاث داخل المنزل"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>إحكام إغلاق الكراتين وتغليف المقاعد والطاولات</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="trucks" data-cursor="view">
+            <img src="assets/images/noor-al-husein-living-room-moving-kuwait.jpg"
+                 srcset="assets/images/noor-al-husein-living-room-moving-kuwait-sm.jpg 640w, assets/images/noor-al-husein-living-room-moving-kuwait.jpg 1280w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                 alt="نقل أثاث الصالة وطاولة الطعام المغلفة بواسطة فريق نور الحسين 99082626"
+                 width="1280" height="714" loading="lazy" decoding="async">
+            <figcaption>تغليف وحمل طاولات السفرة والكنب دون إجهاد أو خدش</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KUWAIT COVERAGE AREAS ==================== -->
+    <section id="areas" class="section areas-section" aria-labelledby="areas-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">تغطية شاملة لكافة المحافظات</span>
+          <h2 id="areas-title">نقل عفش ونجار في جميع مناطق الكويت</h2>
+          <p>اضغط على محافظتك للاطلاع على المناطق المخدومة والاتصال المباشر بفريق نور الحسين.</p>
+        </div>
+
+        <div class="areas-layout reveal">
+          <div class="gov-tabs" id="gov-tabs" role="tablist" aria-label="محافظات الكويت">
+            <button type="button" class="gov-btn active" data-gov="hawalli" data-cursor="interactive">محافظة حولي</button>
+            <button type="button" class="gov-btn" data-gov="capital" data-cursor="interactive">محافظة العاصمة</button>
+            <button type="button" class="gov-btn" data-gov="farwaniya" data-cursor="interactive">محافظة الفروانية</button>
+            <button type="button" class="gov-btn" data-gov="ahmadi" data-cursor="interactive">محافظة الأحمدي</button>
+            <button type="button" class="gov-btn" data-gov="mubarak" data-cursor="interactive">مبارك الكبير</button>
+            <button type="button" class="gov-btn" data-gov="jahra" data-cursor="interactive">محافظة الجهراء</button>
+          </div>
+
+          <div class="gov-details-card">
+            <div class="gov-details-top">
+              <div>
+                <span class="gov-tag">تغطية ميدانية شاملة</span>
+                <h3 id="gov-name">نقل عفش ونجار في محافظة حولي</h3>
+              </div>
+              <a href="tel:+96599082626" class="btn btn-call-primary magnetic" data-call-cta="areas_box" data-cursor="call">
+                <span>اتصل الآن: <strong dir="ltr">99082626</strong></span>
+              </a>
+            </div>
+            <p id="gov-desc" class="gov-desc">
+              فريق نور الحسين متواجد لخدمة أهالي محافظة حولي بنقل العفش، التغليف الاحترافي، وفك وتركيب غرف النوم وإيكيا.
+            </p>
+            <div id="gov-districts" class="districts-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST / WHY US ==================== -->
+    <section class="section why-section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">معايير العمل في نور الحسين</span>
+          <h2 id="why-title">لماذا يفضل العملاء الاتصال بشركة نور الحسين؟</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">👷</div>
+            <h3>طاقم متمرس بزي رسمي موحد</h3>
+            <p>عمالة متعاونة ومدربة تتعامل مع أثاث منزلك باحترافية عالية وهدوء ونظام داخل المنزل.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🪚</div>
+            <h3>نجارون مرافقون لعمليات النقل</h3>
+            <p>لا حاجة للبحث عن نجار منفصل؛ فريقنا يضم نجارين متخصصين لفك وتركيب كافة أنواع الأثاث.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🛡️</div>
+            <h3>خامات تغليف قوية ومتنوعة</h3>
+            <p>نجهز كل نقلة برولات البابلز، الاسترتش، الفوم، والكراتين المقواة لحماية الأخشاب والمفروشات.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🚚</div>
+            <h3>شاحنات نقل مغلقة ومبطنة</h3>
+            <p>أسطول سيارات مخصصة لنقل الأثاث بأمان بعيداً عن عوامل الجو والغبار في طرق الكويت.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ SECTION (SEO GOLDMINE) ==================== -->
+    <section id="faq" class="section faq-section" aria-labelledby="faq-title">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">إجابات واضحة لاستفساراتكم</span>
+          <h2 id="faq-title">الأسئلة الشائعة حول نقل العفش والنجارة بالكويت</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question" aria-expanded="true" data-cursor="interactive">
+              <span>ما الخدمات التي تقدمها شركة نور الحسين لنقل العفش بالكويت؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>نقدم خدمة نقل عفش شاملة تشمل فك الأثاث وغرف النوم على يد نجار متخصص، والتغليف الكامل بالبابلز والاسترتش والكراتين، والنقل داخل شاحنات مغلقة مجهزة، ثم إعادة التركيب والترتيب في الموقع الجديد في جميع مناطق الكويت.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" data-cursor="interactive">
+              <span>هل يمكن طلب نجار لفك وتركيب غرف النوم أو أثاث إيكيا وميداس؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>نعم بالتأكيد، لدينا نجارون محترفون متخصصون في فك وتركيب جميع موديلات غرف النوم، الخزائن والدواليب الكبيرة، السراير، أثاث إيكيا وميداس، المكاتب، والمطابخ والستائر بأدوات ومعدات حديثة.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" data-cursor="interactive">
+              <span>كيف تحافظون على الكنب والأخشاب والأغراض القابلة للكسر أثناء النقل؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>يتم تغليف الكنب والمراتب بطبقات متينة من الاسترتش لحمايتها من الأتربة والاحتكاك، وتبطين القطع الخشبية والزجاجية والشاشات برولات الفقاعات الهوائية (بابلز)، مع تعبئة المقتنيات الدقيقة في كراتين مقواة مخصصة ورصها بعناية داخل الشاحنة المغلقة.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" data-cursor="interactive">
+              <span>هل تغطون جميع مناطق ومحافظات الكويت؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>نعم، نغطي كافة محافظات الكويت: العاصمة، حولي والسالمية، الفروانية، الأحمدي، الجهراء، ومبارك الكبير، وجميع المناطق السكنية والتجارية.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" data-cursor="interactive">
+              <span>كيف أتواصل مع شركة نور الحسين لطلب النقل أو النجار؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>بكل بساطة يمكنك الضغط على أي زر اتصال في الصفحة أو الاتصال مباشرة على الرقم <strong dir="ltr">99082626</strong> للتحدث مع فريقنا وتنسيق عملية النقل أو النجارة المطلوبة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FINAL HIGH-CONVERSION CALL BANNER ==================== -->
+    <section class="final-cta-section" aria-labelledby="final-cta-title">
+      <div class="container">
+        <div class="final-cta-box reveal">
+          <div class="final-cta-text">
+            <span class="section-eyebrow light">نور الحسين — خدمة نقل عفش ونجارة بالكويت</span>
+            <h2 id="final-cta-title">جاهز لنقل أثاثك بأمان وترتيب مع أمهر النجارين؟</h2>
+            <p>اضغط على زر الاتصال الآن للتحدث مباشرة مع فريق شركة نور الحسين على الرقم <strong dir="ltr">99082626</strong>.</p>
+          </div>
+          <div class="final-cta-actions">
+            <a href="tel:+96599082626" class="btn btn-hero-call magnetic" data-call-cta="final_banner" data-cursor="call">
+              <span class="call-btn-glow" aria-hidden="true"></span>
+              <span class="call-btn-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                </svg>
+              </span>
+              <span class="call-btn-labels">
+                <span class="call-btn-kicker">اتصال هاتفي مباشر</span>
+                <strong class="call-btn-number" dir="ltr">99082626</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-emblem">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M12 24 L32 12 L52 24 V46 C52 49.3 49.3 52 46 52 H18 C14.7 52 12 49.3 12 46 Z" stroke="#FBBF24" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M22 32 H42 M22 40 H34" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="44" cy="40" r="5" fill="#FBBF24"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong class="brand-name">شركة نور الحسين</strong>
+            <small class="brand-sub">نقل وتغليف العفش والنجارة بالكويت</small>
+          </span>
+        </div>
+        <p class="footer-about">
+          شركة متخصصة في نقل وتغليف الأثاث المنزلي والمكتبي بالكويت، وخدمات النجارة المتكاملة لفك وتركيب
+          غرف النوم والدواليب والمطابخ وإيكيا وميداس بشاحنات مغلقة مجهزة.
+        </p>
+        <a href="tel:+96599082626" class="footer-phone-link" data-call-cta="footer_phone" data-cursor="call">
+          <span>📞 هاتف التواصل المباشر:</span>
+          <strong dir="ltr">99082626</strong>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط مختصرة</h4>
+        <ul>
+          <li><a href="#services">خدمات نقل العفش</a></li>
+          <li><a href="#carpenter">نجار فك وتركيب الأثاث</a></li>
+          <li><a href="#process">خطوات العمل</a></li>
+          <li><a href="#gallery">معرض صور الأعمال</a></li>
+          <li><a href="#areas">مناطق التغطية بالكويت</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>خدماتنا بالكويت</h4>
+        <ul>
+          <li>نقل عفش المنازل والفلل والشقق</li>
+          <li>نجار فك وتركيب غرف النوم</li>
+          <li>تركيب وفك أثاث إيكيا وميداس</li>
+          <li>تغليف الأثاث بالبابلز والاسترتش</li>
+          <li>نقل أثاث المكاتب والشركات</li>
+          <li>تجهيز كراتين نقل مقواة</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="current-year">2026</span> شركة نور الحسين لنقل العفش والنجارة — جميع محافظات الكويت</p>
+        <p>رقم الاتصال المباشر: <a href="tel:+96599082626" data-call-cta="footer_bottom" dir="ltr">99082626</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PERSISTENT FLOATING CALL WIDGET (ALWAYS VISIBLE) ==================== -->
+  <div class="floating-call-dock" aria-label="أيقونة اتصال مباشرة">
+    <a href="tel:+96599082626"
+       class="floating-call-btn"
+       data-call-cta="floating_persistent_icon"
+       data-cursor="call"
+       aria-label="اتصل الآن بشركة نور الحسين 99082626">
+      <span class="floating-ring ring-1" aria-hidden="true"></span>
+      <span class="floating-ring ring-2" aria-hidden="true"></span>
+      <span class="floating-phone-svg" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+        </svg>
+      </span>
+      <span class="floating-call-pill">
+        <small>اتصل الآن</small>
+        <strong dir="ltr">99082626</strong>
+      </span>
+    </a>
+
+    <button type="button"
+            id="scroll-top-btn"
+            class="scroll-top-btn"
+            data-cursor="interactive"
+            aria-label="العودة للأعلى">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Bottom Sticky Conversion Bar -->
+  <div class="mobile-sticky-bar" aria-label="شريط الاتصال الثابت للجوال">
+    <a href="tel:+96599082626" class="mobile-sticky-call" data-call-cta="mobile_sticky_bar">
+      <span class="mobile-pulse-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+        </svg>
+      </span>
+      <span>اتصل الآن بشركة نور الحسين</span>
+      <strong dir="ltr">99082626</strong>
+    </a>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="إغلاق المعاينة" data-cursor="interactive">✕</button>
+    <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="الصورة السابقة" data-cursor="interactive">❯</button>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-footer">
+        <p id="lightbox-caption"></p>
+        <a href="tel:+96599082626" class="btn btn-call-primary" data-call-cta="lightbox_cta" data-cursor="call">
+          <span>اتصل بنا: <strong dir="ltr">99082626</strong></span>
+        </a>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="الصورة التالية" data-cursor="interactive">❮</button>
+  </div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
