@@ -114,7 +114,7 @@
   }
 
   /* ---------------------------------------------------------
-     3. Toast Helper & Copy Phone Number
+     3. Toast Helper
   --------------------------------------------------------- */
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
@@ -125,25 +125,6 @@
     toastEl.classList.add('show');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
-  }
-
-  const copyPhoneBtn = document.getElementById('copy-phone-btn');
-  if (copyPhoneBtn) {
-    copyPhoneBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(PHONE_DISPLAY);
-        showToast(`تم نسخ رقم شركة نور الحسين (${PHONE_DISPLAY}) بنجاح`);
-      } catch (_) {
-        const input = document.createElement('input');
-        input.value = PHONE_DISPLAY;
-        document.body.appendChild(input);
-        input.select();
-        document.execCommand('copy');
-        document.body.removeChild(input);
-        showToast(`تم نسخ الرقم: ${PHONE_DISPLAY}`);
-      }
-      trackEvent('phone_number_copied', { phone_number: PHONE_DISPLAY });
-    });
   }
 
   /* ---------------------------------------------------------

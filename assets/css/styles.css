@@ -586,20 +586,6 @@ button {
   transform: translateX(-5px);
 }
 
-.btn-copy-phone {
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  padding: 0.95rem 1.25rem;
-  font-size: 0.95rem;
-  backdrop-filter: blur(8px);
-}
-
-.btn-copy-phone:hover {
-  background: rgba(255, 255, 255, 0.18);
-  transform: translateY(-2px);
-}
-
 .hero-pillars {
   list-style: none;
   padding: 0;
@@ -1993,12 +1979,6 @@ button {
 
   .call-btn-number {
     font-size: 1.32rem;
-  }
-
-  .btn-copy-phone {
-    width: 100%;
-    justify-content: center;
-    padding: 0.72rem 1rem;
   }
 
   .hero-floating-card {
